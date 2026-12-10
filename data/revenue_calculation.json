@@ -1,32 +1,32 @@
 {
-  "calculated_at": "2026-12-09T18:55:33.682838+00:00",
+  "calculated_at": "2026-12-10T20:50:40.958043+00:00",
   "inputs": {
-    "supply_fetched_at": "2026-12-09T18:55:32.832870+00:00",
-    "yield_fetched_at": "2026-12-09T18:55:33.208249+00:00",
-    "yield_observation_date": "2026-12-07",
+    "supply_fetched_at": "2026-12-10T20:50:39.929277+00:00",
+    "yield_fetched_at": "2026-12-10T20:50:40.434976+00:00",
+    "yield_observation_date": "2026-12-08",
     "tbill_spot_pct": 0.0426,
-    "tbill_rate_used_pct": 0.041479999999999996,
+    "tbill_rate_used_pct": 0.04156666666666667,
     "tbill_rate_basis": "trailing_30d_avg",
     "USDT_reserves_as_of": "2026-06-30",
     "USDC_reserves_as_of": "2026-06-30",
     "USDe_reserves_as_of": "2026-06-30",
-    "susde_fetched_at": "2026-12-09T18:55:33.681018+00:00"
+    "susde_fetched_at": "2026-12-10T20:50:40.956127+00:00"
   },
   "USDT": {
-    "gross_interest": 5472940365.970805
+    "gross_interest": 5482097373.517127
   },
   "USDC": {
-    "reserve_income": 2438560581.838032,
-    "coinbase_share": 1066494248.9554424,
-    "circle_retained": 1372066332.8825893
+    "reserve_income": 2437575914.053771,
+    "coinbase_share": 1066063608.6273459,
+    "circle_retained": 1371512305.426425
   },
   "USDe": {
-    "reserve_income": 42650575.90904931,
+    "reserve_income": 54717486.44405651,
     "ethena_share": 196966.16666666666,
-    "passed_to_holders": 42453609.742382646,
-    "susde_staked": 969260496.4014304,
-    "staked_share_of_supply": 0.21093976206520254,
-    "apy_used": 0.0438,
-    "apy_source": "config_snapshot"
+    "passed_to_holders": 54520520.27738985,
+    "susde_staked": 939392554.2191263,
+    "staked_share_of_supply": 0.20477168142769833,
+    "apy_used": 0.05803805877800494,
+    "apy_source": "onchain_7d"
   }
 }
